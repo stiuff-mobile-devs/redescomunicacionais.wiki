@@ -1,7 +1,4 @@
-
----
-
-### **3. Guia do Usuário**
+### **Guia do Usuário**
 
 ```markdown
 # Guia do Usuário 📝
