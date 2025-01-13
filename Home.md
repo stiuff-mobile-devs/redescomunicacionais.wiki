@@ -1,7 +1,7 @@
 # Bem-vindo ao Aplicativo de Notícias Locais! 📱
 
 ## Sobre o Projeto
-Este é um projeto desenvolvido pela **Faculdade UFF**, em parceria com o curso de Computação, sob orientação da professora **Jacqueline da Silva Deolindo Curvello** e coorientação de **Cosme Faria Corrêa**. O desenvolvimento é realizado pelos bolsistas **Vitor Viana da Silva** e **João Pedro da Silveira Fontinele**.
+Este é um projeto desenvolvido pela **Univerisdade Federal Fluminense (UFF)**, em parceria com o curso de Computação, sob orientação da professora **Jacqueline da Silva Deolindo Curvello** e coorientação de **Cosme Faria Corrêa**. O desenvolvimento é realizado pelos bolsistas **Vitor Viana da Silva** e **João Pedro da Silveira Fontinele**.
 
 ### Objetivo do Aplicativo
 _"Esta é uma mídia pública que tem como objetivo enriquecer a vida da comunidade por meio da democratização da produção e do acesso às notícias e informações locais com responsabilidade e qualidade."_  
